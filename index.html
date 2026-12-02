@@ -288,21 +288,21 @@
           <div class="frame"><img src="assets/anh1.jpg" alt="Minh Hoàng và Diệu Vi"></div>
           <div class="frame"><img src="assets/anh2.jpg" alt="Minh Hoàng và Diệu Vi"></div>
           <div class="frame"><img src="assets/anh3.jpg" alt="Minh Hoàng và Diệu Vi"></div>
-          <p class="stamp">28.12.2026</p>
+          <p class="stamp">16.12.2026</p>
         </div>
       </div>
     </div>
-    <p class="place"><span class="venue">The Harvest</span><span class="city">Hồ Chí Minh</span></p>
+    <p class="place"><span class="venue">Tư gia Nhà Gái</span><span class="city">Hà Tĩnh</span></p>
   </section>
 
   <section>
     <h2 class="script">Ngày cưới</h2>
     <span class="rule"></span>
     <div class="schedule">
-      <p class="item-copy" style="margin-top:0">Đến dự buổi tiệc chung vui cùng gia đình chúng tôi.</p>
-      <h3 class="item-title" style="margin-top:1.5rem">ĐÓN KHÁCH VÀO LÚC<br>17 GIỜ 30 - THỨ 2</h3>
-      <p class="bigdate">28 . 12 . 2026</p>
-      <p class="item-copy" style="font-style:italic">(Nhằm ngày 20 tháng 11 năm Bính Ngọ)</p>
+      <p class="item-copy" style="margin-top:0">Tới dự bữa cơm thân mật mừng lễ thành hôn của hai con chúng tôi.</p>
+      <h3 class="item-title" style="margin-top:1.5rem">VÀO LÚC<br>10 GIỜ 30 - THỨ TƯ</h3>
+      <p class="bigdate">16 . 12 . 2026</p>
+      <p class="item-copy" style="font-style:italic">(Tức ngày 08 tháng 11 năm Bính Ngọ)</p>
     </div>
   </section>
 
@@ -341,10 +341,9 @@
     <h2 class="kicker">Địa điểm</h2>
     <span class="rule"></span>
     <div class="block">
-      <p class="venue-meta">Nhà hàng</p>
-      <h3 class="venue-name">The Harvest</h3>
-      <p class="venue-meta">(Sảnh ngoài trời)</p>
-      <p class="venue-line">12a An Tư Công Chúa, Bình Khánh, An Khánh, Hồ Chí Minh</p>
+      <p class="venue-meta">Được tổ chức tại</p>
+      <h3 class="venue-name">Tư gia Nhà Gái</h3>
+      <p class="venue-line">Thôn Thịnh Xá, xã Sơn Tiến, tỉnh Hà Tĩnh</p>
     </div>
     <div class="map"><iframe id="map" title="Bản đồ" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
     <div class="actions">
@@ -392,10 +391,10 @@
 
 <audio id="audio" src="assets/music.mp3" loop preload="auto"></audio>
 <script>
-const target = new Date("2026-12-28T17:30:00+07:00").getTime();
+const target = new Date("2026-12-16T10:30:00+07:00").getTime();
 const $ = id => document.getElementById(id);
 let playing = false;
-const mapQuery = "Nhà hàng The Harvest, 12a An Tư Công Chúa, Bình Khánh, An Khánh, Hồ Chí Minh";
+const mapQuery = "Thôn Thịnh Xá, xã Sơn Tiến, Hà Tĩnh";
 
 function tick() {
   const s = Math.max(0, target - Date.now()) / 1000;
@@ -443,7 +442,7 @@ $("map").src = "https://maps.google.com/maps?q=" + encodeURIComponent(mapQuery) 
 $("calendar").onclick = () => {
   const ics = [
     "BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Minh Hoang & Dieu Vi//Wedding//VI","BEGIN:VEVENT",
-    "DTSTART:20261228T173000","DTEND:20261228T210000",
+    "DTSTART:20261216T103000","DTEND:20261216T133000",
     "SUMMARY:Minh Hoàng & Diệu Vi — Lễ thành hôn",
     "LOCATION:" + mapQuery,
     "END:VEVENT","END:VCALENDAR"
